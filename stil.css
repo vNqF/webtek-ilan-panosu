@@ -89,17 +89,39 @@ button:hover {
 }
 
 /* İlan listesi için temel görünüm */
+/* Mobile First: Telefonlarda tek sütun */
 #ilanlar {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
     list-style: none;
     padding: 0;
+    margin: 20px 0;
 }
 
+/* İlan kartları */
 .kart {
     background-color: var(--kart-arkaplan);
     border: 1px solid var(--kenarlik);
-    padding: 18px;
-    margin-bottom: 16px;
+    padding: 20px;
+    margin: 0;
     border-radius: 10px;
+    box-shadow: var(--golge);
+}
+
+/* Tablet ve üzeri */
+@media (min-width: 768px) {
+    #ilanlar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Büyük ekranlar */
+@media (min-width: 1200px) {
+    #ilanlar {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
 
 /* Form alanları */
