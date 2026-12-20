@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Staj ve İş İlanı Panosu</title>
     <link rel="stylesheet" href="stil.css">
-    <script src="app.js" defer></script>
+    <script type="module" src="app.js"></script>
 </head>
 <body>
 
@@ -22,7 +22,10 @@
     <main>
 
         <section id="ilanlar-bolumu">
-            <h2>Staj ve İş İlanları</h2>
+            <h2>
+                Staj ve İş İlanları
+                <span id="liste-sayisi">Başvuracaklarım: 0</span>
+            </h2>
 
             <div class="filtreler">
 
@@ -110,7 +113,7 @@
                     </select>
                 </div>
 
-                <div>
+                <div class="onay">
                     <input
                         type="checkbox"
                         id="onay"

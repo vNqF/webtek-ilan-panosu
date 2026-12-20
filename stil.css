@@ -88,7 +88,6 @@ button:hover {
     opacity: 0.9;
 }
 
-
 .filtreler {
     display: flex;
     flex-wrap: wrap;
@@ -118,8 +117,6 @@ button:hover {
     background-color: white;
 }
 
-/* İlan listesi için temel görünüm */
-/* Mobile First: Telefonlarda tek sütun */
 #ilanlar {
     display: grid;
     grid-template-columns: 1fr;
@@ -177,4 +174,25 @@ footer {
     color: white;
     text-align: center;
     padding: 16px;
+}
+
+.basvur {
+    margin-top: 12px;
+    background-color: var(--ana);
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.basvur:hover {
+    opacity: 0.85;
+}
+
+#liste-sayisi {
+    font-size: 14px;
+    font-weight: normal;
+    color: var(--ikincil-metin);
+    margin-left: 10px;
 }
