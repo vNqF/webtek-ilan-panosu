@@ -1,0 +1,128 @@
+:root {
+    --ton: 196;
+    --ana: hsl(var(--ton) 60% 35%);
+
+    --arka-plan: #f5f7fb;
+    --kart-arkaplan: #ffffff;
+    --metin: #1f2937;
+    --ikincil-metin: #64748b;
+    --kenarlik: #e2e8f0;
+    --acik-ton: hsl(var(--ton) 60% 95%);
+
+    --golge: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Genel ayarlar */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--arka-plan);
+    color: var(--metin);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--ana);
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+/* Ana içerik */
+main {
+    padding: 24px;
+}
+
+section {
+    background-color: var(--kart-arkaplan);
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: var(--golge);
+}
+
+h2, h3 {
+    color: var(--ana);
+}
+
+a {
+    color: var(--ana);
+}
+
+/* Form elemanları */
+input,
+select {
+    padding: 10px;
+    border: 1px solid var(--kenarlik);
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    background-color: var(--ana);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* İlan listesi için temel görünüm */
+#ilanlar {
+    list-style: none;
+    padding: 0;
+}
+
+.kart {
+    background-color: var(--kart-arkaplan);
+    border: 1px solid var(--kenarlik);
+    padding: 18px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+}
+
+/* Form alanları */
+#basvuru div {
+    margin-bottom: 16px;
+}
+
+#basvuru label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Durum mesajı */
+#durum,
+#basvuru-ileti {
+    color: var(--ikincil-metin);
+}
+
+/* Footer */
+footer {
+    background-color: var(--ana);
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
