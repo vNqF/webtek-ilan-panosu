@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -25,8 +26,81 @@
             <ul id="ilanlar"></ul>
         </section>
 
-        <section id="basvuru">
+        <section id="basvuru-bolumu">
             <h2>Başvuru Formu</h2>
+
+            <form id="basvuru">
+
+                <div>
+                    <label for="ad-soyad">Ad Soyad</label>
+                    <input
+                        type="text"
+                        id="ad-soyad"
+                        name="ad-soyad"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="eposta">E-posta</label>
+                    <input
+                        type="email"
+                        id="eposta"
+                        name="eposta"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="telefon">Cep Telefonu</label>
+                    <input
+                        type="tel"
+                        id="telefon"
+                        name="telefon"
+                        pattern="05[0-9]{9}"
+                        title="05 ile başlayan 11 rakam giriniz."
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="baglanti">GitHub ya da CV bağlantınız</label>
+                    <input
+                        type="url"
+                        id="baglanti"
+                        name="baglanti"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="ilgi-alani">İlgilendiğiniz alan</label>
+                    <select id="ilgi-alani" name="ilgi-alani" required>
+                        <option value="">Seçiniz</option>
+                        <option value="on-yuz">Ön yüz</option>
+                        <option value="arka-uc">Arka uç</option>
+                        <option value="veri">Veri</option>
+                        <option value="sistem">Sistem</option>
+                    </select>
+                </div>
+
+                <div>
+                    <input
+                        type="checkbox"
+                        id="onay"
+                        name="onay"
+                        required
+                    >
+                    <label for="onay">
+                        Bilgilerimin bu başvuru için kullanılmasını kabul ediyorum.
+                    </label>
+                </div>
+
+                <button type="submit">Başvuruyu Gönder</button>
+
+            </form>
+
+            <p id="basvuru-ileti" role="status"></p>
         </section>
 
     </main>
@@ -35,5 +109,6 @@
         <p>damien adjalte · 2026</p>
     </footer>
 
+    <script src="form.js" defer></script>
 </body>
 </html>
