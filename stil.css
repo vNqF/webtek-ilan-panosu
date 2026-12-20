@@ -88,6 +88,36 @@ button:hover {
     opacity: 0.9;
 }
 
+
+.filtreler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.filtreler div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 220px;
+}
+
+.filtreler label {
+    font-weight: bold;
+    color: var(--metin);
+}
+
+.filtreler input,
+.filtreler select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--kenarlik);
+    border-radius: 8px;
+    background-color: white;
+}
+
 /* İlan listesi için temel görünüm */
 /* Mobile First: Telefonlarda tek sütun */
 #ilanlar {

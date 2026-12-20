@@ -78,5 +78,25 @@
     "sehir": "Bursa",
     "sonBasvuru": "2027-01-25",
     "aciklama": "Kampüs ağının izlenmesi, cihaz envanteri ve kullanıcı desteği."
+  },
+  {
+      "id": 9,
+      "pozisyon": "Java Geliştirici Stajyeri",
+      "firma": "Bytemounts Yazılım",
+      "alan": "arka-uc",
+      "tur": "iş",
+      "sehir": "İstanbul",
+      "sonBasvuru": "2027-09-24",
+      "aciklama": "Java ve REST API kullanarak backend uygulamalarının geliştirilmesine destek olacak stajyer."
+  },
+  {
+      "id": 10,
+      "pozisyon": "Veri Analistik Uzmanı",
+      "firma": "AWS Teknolojileri",
+      "alan": "veri",
+      "tur": "staj",
+      "sehir": "ankara",
+      "sonBasvuru": "2027-01-31",
+      "aciklama": "Veri analizi, SQL sorguları ve raporlama süreçlerinde görev alacak uzman."
   }
 ]
